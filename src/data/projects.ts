@@ -25,7 +25,8 @@ export interface Project {
   next?: string;
   tags: string[];
   tech: string[];
-  repoUrl: string;
+  /** Public source, if any. Left out while a project's repository is private. */
+  repoUrl?: string;
   /** Deployed demo, if any. Required for 'iframe' and 'link' modes. */
   liveUrl?: string;
   embed: EmbedMode;

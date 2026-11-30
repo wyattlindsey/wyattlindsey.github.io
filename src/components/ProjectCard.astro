@@ -63,9 +63,13 @@ const canOpen = project.embed !== 'repo' && !!project.liveUrl;
           </a>
         )
       }
-      <a href={project.repoUrl} target="_blank" rel="noopener">
-        Source on GitHub ↗
-      </a>
+      {
+        project.repoUrl && (
+          <a href={project.repoUrl} target="_blank" rel="noopener">
+            Source on GitHub ↗
+          </a>
+        )
+      }
       {
         canEmbed && (
           <button class="link-button" type="button" data-close hidden>
