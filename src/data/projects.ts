@@ -69,6 +69,31 @@ export const projects: Project[] = [
     featured: true,
   },
   {
+    slug: 'groundwork',
+    title: 'Groundwork',
+    pitch:
+      'Rain on real ground: a storm run over USGS 1 m elevation data, simulated on the GPU in ' +
+      'the browser.',
+    description:
+      'A work in progress toward a drainage planner for a property. So far it reads real LiDAR ' +
+      'terrain from USGS straight into the browser and runs a shallow-water storm over it in ' +
+      'WebGPU compute: rain, runoff, ponding, and water soaking into the soil, with a running ' +
+      'check that the water adds up. The GPU solver is tested against a 64-bit CPU reference. ' +
+      'Nothing is calibrated against measured floods yet, and the page says so. It needs a ' +
+      'browser with WebGPU.',
+    next:
+      'Type an address and outline the lot, then reshape the ground with trenches, swales, and ' +
+      'berms, place drains, and run the same storm again to see what changed.',
+    tags: ['simulation', 'WebGPU', '3D', 'terrain'],
+    tech: ['WebGPU compute', 'three.js TSL', 'React Three Fiber', 'Next.js', 'TypeScript'],
+    liveUrl: 'https://groundwork-beige-sigma.vercel.app/lab/water/demo',
+    embed: 'iframe',
+    poster: '/posters/groundwork.png',
+    aspect: 16 / 10,
+    year: 2026,
+    featured: true,
+  },
+  {
     slug: 'rootwise',
     title: 'Rootwise',
     pitch:
